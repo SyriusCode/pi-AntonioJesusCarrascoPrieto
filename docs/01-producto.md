@@ -10,9 +10,16 @@
 ## 1. El problema
 🧭 Describe la situación real, no la app. *Mal:* «una web de reservas». *Bien:* «el profesorado reserva aulas en una hoja de conserjería; hay dobles reservas y nadie sabe qué está libre sin ir a mirar».
 
-- **Qué pasa hoy:**
-- **Cómo se resuelve ahora (y por qué falla):**
-- **Por qué merece la pena mejorarlo:**
+- **Qué pasa hoy:** Hay pocos juegos educativos que de verdad enganchen a los niños. Muchas apps de este tipo acaban pareciendo 
+ejercicios de clase con otro 
+envoltorio, y el niño lo nota enseguida. Lo que falta es un juego donde aprender sea parte de la diversión, no un paso 
+previo para 
+conseguir algo, y donde el niño vea que va progresando a medida que juega. 
+- **Cómo se resuelve ahora (y por qué falla):** Ahora mismo hay aplicaciones educativas por un lado y videojuegos de entretenimiento por otro, pero pocas veces van 
+de la mano. Casi 
+nunca encuentras algo que mezcle aprender con una sensación de progreso real dentro del propio juego.
+- **Por qué merece la pena mejorarlo:** Porque si el aprendizaje está metido dentro del juego, en vez de encima, es mucho más probable que el niño quiera 
+seguir jugando y, de paso, siga aprendiendo sin darse mucha cuenta. 
 
 ## 2. Los usuarios
 
@@ -20,8 +27,9 @@
 
 | Usuario / perfil | Qué le duele hoy | Qué quiere conseguir |
 |---|---|---|
-| | | |
-| | | |
+| Niño/a de 8-12 años  | Busca divertirse, superar retos y aprender de una forma entretenida  | Jugar, aprender y conseguir recompensas para mejorar su refugio |
+| Padre/madre o tutor  | Busca una actividad segura que combine entretenimiento y aprendizaje | Ofrecer al menor una experiencia de ocio con valor educativo |
+| Administrador | Necesita comprobar el funcionamiento de los juegos antes de ponerlos a disposición de los usuarios | Probar los juegos y controlar su visibilidad |
 
 ## 3. La propuesta de valor
 🧭 Plantilla: *Una aplicación web para* [usuario] *que le permita* [acción] *y así* [resultado].
@@ -37,7 +45,7 @@
 
 | # | Capacidad del producto mínimo viable | Usuario | Qué necesidad resuelve |
 |---|---|---|---|
-| 1 | | | |
+| 1 | Acceso y gestión básica de usuarios |  | |
 | 2 | | | |
 | 3 | | | |
 
