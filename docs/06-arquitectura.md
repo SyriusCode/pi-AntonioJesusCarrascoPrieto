@@ -40,11 +40,11 @@
 | POST | `/api/...` | | HU-__ |
 
 ## 4. Diagrama
-🧭 Cajas y flechas: navegador → API → base de datos, y dónde se despliega cada pieza. Guárdalo en `docs/img/06-arquitectura.png`.
+🧭 Cajas y flechas: navegador → API → base de datos, y dónde se despliega cada pieza. Guárdalo en `docs/06-arquitectura.png`.
 
 > 💡 **Ejemplo ReservAula:** Navegador → API en el hosting → base de datos MySQL en el mismo hosting.
 
-![Arquitectura](img/06-arquitectura.png)
+![Arquitectura](06-arquitectura.png)
 
 ## 5. Esqueleto andante (walking skeleton) 🚀
 🧭 Es lo más importante de la fase: **la versión más fina posible que atraviesa todas las piezas y está online**. Por ejemplo, una página que llama a `GET /api/...` y muestra datos reales de tu base de datos.

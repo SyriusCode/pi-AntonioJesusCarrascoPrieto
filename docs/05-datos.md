@@ -44,11 +44,11 @@
 | RN-__ | ☐ Base de datos ☐ Servidor | |
 
 ## 5. Diagrama
-🧭 Con dbdiagram.io, draw.io o MySQL Workbench. Guárdalo en `docs/img/05-modelo.png`.
+🧭 Con dbdiagram.io, draw.io o MySQL Workbench. Guárdalo en `docs/05-modelo.png`.
 
 > 💡 **Ejemplo ReservAula:** Cuatro cajas (USUARIO, AULA, FRANJA y RESERVA) unidas por líneas 1 : N hacia RESERVA.
 
-![Modelo de datos](img/05-modelo.png)
+![Modelo de datos](05-modelo.png)
 
 ## 6. Hazlo real
 

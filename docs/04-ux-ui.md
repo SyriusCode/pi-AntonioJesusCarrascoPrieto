@@ -27,7 +27,7 @@
 | | | |
 
 ## 3. Wireframes
-🧭 En papel, Penpot o Figma. Estructura y contenido, sin colores. Guárdalos en `docs/img/04-*.png`.
+🧭 En papel, Penpot o Figma. Estructura y contenido, sin colores. Guárdalos en `docs/04-*.png`.
 
 > 💡 **Ejemplo ReservAula:** Wireframe de «Semana del aula»: nombre del aula arriba, tabla de días y franjas, botón «Reservar».
 

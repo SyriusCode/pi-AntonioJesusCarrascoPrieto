@@ -9,7 +9,7 @@
 2.
 3.
 
-![](img/guia-tarea1.png)
+![](guia-tarea1.png)
 
 ## Cómo [tarea 2]
 1.
