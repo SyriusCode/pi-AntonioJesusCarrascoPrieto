@@ -1,0 +1,108 @@
+// DinoReto - modelo para dbdiagram.io. CHECK: consultar schema.sql.
+Table usuario {
+  id int [pk, increment, not null]
+  nombre_usuario varchar(40) [not null, unique]
+  correo varchar(150) [not null, unique]
+  password_hash varchar(255) [not null]
+  rol varchar(10) [not null, default: 'USUARIO']
+  monedas int [not null, default: 0]
+  creado_en datetime [not null, default: `CURRENT_TIMESTAMP`]
+}
+
+Table actividad {
+  id int [pk, increment, not null]
+  codigo varchar(60) [not null, unique]
+  nombre varchar(100) [not null]
+  descripcion varchar(300) [not null]
+  tipo varchar(20) [not null]
+  asignatura varchar(60)
+  imagen varchar(255)
+  visible tinyint [not null, default: 0]
+}
+
+Table partida {
+  id int [pk, increment, not null]
+  codigo_partida varchar(36) [not null, unique]
+  usuario_id int [not null]
+  actividad_id int [not null]
+  resultado varchar(20) [not null]
+  monedas_obtenidas int [not null, default: 0]
+  experiencia_obtenida int [not null, default: 0]
+  finalizada_en datetime [not null, default: `CURRENT_TIMESTAMP`]
+}
+
+Table nivel_experiencia {
+  nivel int [pk, not null]
+  experiencia_minima int [not null, unique]
+}
+
+Table refugio {
+  id int [pk, increment, not null]
+  usuario_id int [not null, unique]
+}
+
+Table elemento_refugio {
+  id int [pk, increment, not null]
+  codigo varchar(60) [not null, unique]
+  nombre varchar(100) [not null]
+  descripcion varchar(300) [not null]
+}
+
+Table nivel_elemento {
+  elemento_id int [not null]
+  nivel int [not null]
+  coste int [not null]
+  imagen varchar(255) [not null]
+  indexes {
+    (elemento_id, nivel) [pk]
+  }
+}
+
+Table refugio_elemento {
+  refugio_id int [not null]
+  elemento_id int [not null]
+  nivel int [not null]
+  indexes {
+    (refugio_id, elemento_id) [pk]
+  }
+}
+
+Table mejora_refugio {
+  id int [pk, increment, not null]
+  refugio_id int [not null]
+  elemento_id int [not null]
+  nivel int [not null]
+  coste_pagado int [not null]
+  realizada_en datetime [not null, default: `CURRENT_TIMESTAMP`]
+  indexes {
+    (refugio_id, elemento_id, nivel) [unique]
+  }
+}
+
+Table logro {
+  id int [pk, increment, not null]
+  codigo varchar(60) [not null, unique]
+  nombre varchar(100) [not null]
+  descripcion varchar(300) [not null]
+  imagen varchar(255)
+}
+
+Table usuario_logro {
+  usuario_id int [not null]
+  logro_id int [not null]
+  conseguido_en datetime [not null, default: `CURRENT_TIMESTAMP`]
+  indexes {
+    (usuario_id, logro_id) [pk]
+  }
+}
+
+Ref: partida.usuario_id > usuario.id
+Ref: partida.actividad_id > actividad.id
+Ref: refugio.usuario_id - usuario.id
+Ref: nivel_elemento.elemento_id > elemento_refugio.id
+Ref: refugio_elemento.refugio_id > refugio.id
+Ref: refugio_elemento.(elemento_id, nivel) > nivel_elemento.(elemento_id, nivel)
+Ref: mejora_refugio.refugio_id > refugio.id
+Ref: mejora_refugio.(elemento_id, nivel) > nivel_elemento.(elemento_id, nivel)
+Ref: usuario_logro.usuario_id > usuario.id
+Ref: usuario_logro.logro_id > logro.id
